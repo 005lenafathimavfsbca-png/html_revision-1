@@ -1,0 +1,3 @@
+What is the purpose of the rel="noopener" attribute?
+rel="noopener" helps protect a webpage when opening an external link in a new tab.
+
